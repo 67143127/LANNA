@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="ศิลปวัฒนธรรมล้านนา - หน้าแรก" />
+    <title>ศิลปวัฒนธรรมล้านนา</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      function toggleNav(){document.querySelector('.nav-list').classList.toggle('show')}
+      document.addEventListener('click', e => { if(e.target.matches('.nav-list a')) document.querySelector('.nav-list').classList.remove('show') })
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <h1 class="site-title">ศิลปวัฒนธรรมล้านนา</h1>
+        </div>
+        <button class="nav-toggle" aria-label="เปิดเมนู" onclick="toggleNav()">เมนู ☰</button>
+        <nav class="nav-list" aria-label="เมนูหลัก">
+          <a href="index.html">หน้าแรก</a>
+          <a href="history.html">ประวัติ</a>
+          <a href="festivals.html">เทศกาล</a>
+          <a href="arts.html">ศิลปะ</a>
+          <a href="crafts.html">หัตถกรรม</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-left">
+              <h2>ยินดีต้อนรับสู่ศิลปวัฒนธรรมล้านนา</h2>
+              <p>เว็บไซต์นี้นำเสนอประวัติ ประเพณี ศิลปกรรม และหัตถกรรมของล้านนา พร้อมแหล่งข้อมูลอ่านต่อ</p>
+              <p class="callout">ค้นพบเรื่องราว ภาพ และกิจกรรมท้องถิ่น — เลื่อนลงเพื่อสำรวจหัวข้อเด่นและภาพตัวอย่าง</p>
+              <p class="hero-actions">
+                <a class="cta" href="#explore">สำรวจเดี๋ยวนี้</a>
+                <a class="cta secondary" href="history.html">อ่านเรื่องย่อ</a>
+              </p>
+            </div>
+          </div> 
+        </div>
+      </section>
+
+      <hr class="decorative-hr" aria-hidden="true">
+
+      <section class="content-section container">
+        <h3>Highlights</h3>
+        <ul>
+          <li><strong>วัดและสถาปัตยกรรม:</strong> เยี่ยมชมวัดสำคัญที่แสดงศิลปะล้านนา เช่น วัดพระสิงห์ และวัดเจดีย์หลวง พร้อมชมหัตถกรรมไม้แกะสลักและจิตรกรรมฝาผนัง</li>
+          <li><strong>เทศกาล:</strong> ปี๋ใหม่เมือง (สงกรานต์เหนือ), ยี่เป็ง และลอยกระทงสาย ที่มีพิธีกรรม ขบวนแห่ และการละเล่นพื้นบ้าน</li>
+          <li><strong>ศิลปะการแสดง:</strong> ฟ้อนพื้นเมือง ดนตรีพื้นถิ่น และการแสดงละครพื้นบ้าน ที่สะท้อนวิถีชีวิตและความเชื่อ</li>
+          <li><strong>หัตถกรรม:</strong> ผ้าทอมือ, เครื่องเงิน, งานไม้ และจักสานที่ยังคงสืบทอดโดยช่างฝีมือท้องถิ่น</li>
+        </ul>
+      </section>
+
+      <section id="explore" class="content-section container">
+        <h3>สำรวจ</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>ประวัติ</h4>
+            <p>ล้านนามีรากฐานจากอาณาจักรโบราณ เช่น อาณาจักรหริภุญชัย และมีการแลกเปลี่ยนวัฒนธรรมกับเพื่อนบ้าน ตั้งแต่ศิลปะ เครื่องแต่งกาย ไปจนถึงการปกครองท้องถิ่น</p>
+            <ul>
+              <li>ยุคทองของล้านนาและบทบาททางการค้าในภูมิภาค</li>
+              <li>อิทธิพลพุทธศิลป์ในงานจิตรกรรมและสถาปัตยกรรม</li>
+              <li>แหล่งเรียนรู้: วัดสำคัญ และพิพิธภัณฑ์ท้องถิ่น</li>
+            </ul>
+            <p><a class="button" href="history.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>เทศกาล</h4>
+            <p>เทศกาลสำคัญเช่น ปี๋ใหม่เมือง (สงกรานต์เหนือ) ที่เน้นพิธีรดน้ำดำหัวและทำบุญ อีกทั้งมีประเพณีลอยกระทงสายและยี่เป็งที่งดงาม</p>
+            <ul>
+              <li>พิธีรดน้ำดำหัวและการทำบุญ</li>
+              <li>ขบวนแห่และการประกวดเครื่องแต่งกายพื้นเมือง</li>
+              <li>กิจกรรมทางวัฒนธรรมและการสาธิตหัตถกรรม</li>
+            </ul>
+            <p><a class="button" href="festivals.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>ศิลปะ</h4>
+            <p>ศิลปะล้านนาครอบคลุมจิตรกรรมฝาผนัง งานแกะสลักไม้ เครื่องดนตรีพื้นเมือง และการแสดงที่สะท้อนวิถีชีวิตและศรัทธา</p>
+            <ul>
+              <li>จิตรกรรมฝาผนังวัดและเรื่องราวทางพุทธประวัติ</li>
+              <li>งานแกะสลักไม้และการตกแต่งองค์ประกอบสถาปัตยกรรม</li>
+              <li>การแสดงฟ้อน และดนตรีพื้นเมือง</li>
+            </ul>
+            <p><a class="button" href="arts.html">อ่านต่อ</a></p>
+          </article>
+
+          <article class="card">
+            <h4>หัตถกรรม</h4>
+            <p>ผ้าโบราณเช่นผ้าเชียงใหม่ ลวดลายตีนจก การทอมือ และงานเงิน-เครื่องไม้ที่สืบทอดจากช่างฝีมือตระกูลต่างๆ</p>
+            <ul>
+              <li>เทคนิคการทอผ้าแบบดั้งเดิมและลวดลายท้องถิ่น</li>
+              <li>งานเงิน เครื่องประดับ และการลงลายมือ</li>
+              <li>การสนับสนุนชุมชนและการอนุรักษ์ภูมิปัญญา</li>
+            </ul>
+            <p><a class="button" href="crafts.html">อ่านต่อ</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section container">
+        <h3>Featured Articles</h3>
+        <div class="grid">
+          <article class="card feature-card">
+            <h4>เจาะลึกประวัติล้านนา</h4>
+            <p>บทความสรุปเหตุการณ์สำคัญ พร้อมไทม์ไลน์และแหล่งอ้างอิงสำหรับผู้สนใจศึกษาเชิงลึก</p>
+            <p><a class="button" href="history.html">อ่านบทความ</a></p>
+          </article>
+
+          <article class="card feature-card">
+            <h4>เทศกาลและกิจกรรมท้องถิ่น</h4>
+            <p>รวมตารางกิจกรรมตัวอย่าง คู่มือผู้เยี่ยมชม และคำแนะนำเมื่อต้องไปร่วมงานประเพณี</p>
+            <p><a class="button" href="festivals.html">ดูตาราง</a></p>
+          </article>
+
+          <article class="card feature-card">
+            <h4>ช่างฝีมือและหัตถกรรม</h4>
+            <p>แนะนำเทคนิคการทอ งานเงิน และการสนับสนุนชุมชนผู้ผลิตงานฝีมือ</p>
+            <p><a class="button" href="crafts.html">ชมเพิ่มเติม</a></p>
+          </article>
+        </div>
+
+        <p class="callout">Latest: เพิ่มหน้า "บทสัมภาษณ์ช่างฝีมือ" และ "ไทม์ไลน์เชิงโต้ตอบ" — ติดตามอัปเดตในหน้าแต่ละหมวด</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© 2026 ศิลปวัฒนธรรมล้านนา</div>
+    </footer>
+  </body>
+</html>
